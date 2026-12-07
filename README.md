@@ -1,7 +1,7 @@
 # Practice lap analyzer
 
-[![tests](https://github.com/afnanamirruddin/python-f1-practice-lap-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-f1-practice-lap-analyzer/actions/workflows/tests.yml)
-[![Open practice_lap_analyzer.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-f1-practice-lap-analyzer/blob/main/practice_lap_analyzer.ipynb)
+[![tests](https://github.com/byafnan/python-f1-practice-lap-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-f1-practice-lap-analyzer/actions/workflows/tests.yml)
+[![Open practice_lap_analyzer.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-f1-practice-lap-analyzer/blob/main/practice_lap_analyzer.ipynb)
 
 A console tool for a motorsport practice session. It records lap times for any number of drivers, computes each driver's total, average and fastest lap, rates the driver, and prints an aligned results table followed by a session summary.
 
